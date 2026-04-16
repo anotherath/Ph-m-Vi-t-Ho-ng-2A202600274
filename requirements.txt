@@ -1,0 +1,4 @@
+presidio-analyzer
+presidio-anonymizer
+google-genai
+python-dotenv
