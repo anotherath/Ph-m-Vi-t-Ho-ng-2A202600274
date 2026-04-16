@@ -2,7 +2,6 @@
 
 **Học viên:** Phạm Việt Hoàng  
 **Mã học viên:** 2A202600274  
-**Khóa học:** AICB-P1 — AI Agent Development  
 **Ngày nộp:** 16/04/2026
 
 ---
